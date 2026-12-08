@@ -1,5 +1,5 @@
 {
-    "format_version": "1.26.60",
+    "format_version": "1.26.70",
     "minecraft:block": {
         "description": {
             "identifier": "wiki:cardinal_arrow",
@@ -34,8 +34,8 @@
             // Remember that these will not rotate with the geometry so it's best to keep them symmetrical
             "minecraft:collision_box": [
                 {
-                    "origin": [-7, 0, -7],
-                    "size": [14, 1, 14]
+                    "min": [1, 0, 1],
+                    "max": [15, 1, 15]
                 }
             ],
             "minecraft:selection_box": {

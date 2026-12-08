@@ -1,5 +1,5 @@
 {
-    "format_version": "1.26.60",
+    "format_version": "1.26.70",
     "minecraft:block": {
         "description": {
             "identifier": "wiki:custom_head",
@@ -17,8 +17,8 @@
             // Collision and selection boxes
             "minecraft:collision_box": [
                 {
-                    "origin": [-4, 0, -4],
-                    "size": [8, 8, 8]
+                    "min": [4, 0, 4],
+                    "max": [12, 8, 12]
                 }
             ],
             "minecraft:selection_box": {
@@ -42,7 +42,7 @@
                 "explosion_resistance": 5
             },
             "minecraft:destructible_by_mining": {
-                "seconds_to_destroy": 1
+                "base_time_to_destroy": 1
             },
             "minecraft:destruction_particles": {
                 "particle_count": 48,

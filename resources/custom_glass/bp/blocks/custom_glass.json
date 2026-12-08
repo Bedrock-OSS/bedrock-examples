@@ -1,5 +1,5 @@
 {
-    "format_version": "1.26.60",
+    "format_version": "1.26.70",
     "minecraft:block": {
         "description": {
             "identifier": "wiki:custom_glass",
@@ -22,7 +22,7 @@
                 }
             },
             "minecraft:destructible_by_mining": {
-                "seconds_to_destroy": 0.3
+                "base_time_to_destroy": 0.3
             },
             "minecraft:destructible_by_explosion": {
                 "explosion_resistance": 1.5

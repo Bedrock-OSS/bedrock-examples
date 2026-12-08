@@ -4,8 +4,8 @@
         "name": "N-Way Rotation Example",
         "description": "An add-on that demonstrates blocks that can be placed facing a custom number of directions. Example from wiki.bedrock.dev!",
         "uuid": "17477d0a-2e7e-4d35-94a8-dd7c0c7ff4e9",
-        "version": "1.0.1",
-        "min_engine_version": "1.26.60"
+        "version": "1.0.2",
+        "min_engine_version": "1.26.70"
     },
     "metadata": {
         "authors": ["Bedrock OSS", "QuazChick"],
@@ -17,14 +17,14 @@
         {
             "type": "data",
             "uuid": "f5a70b48-4da3-4ce8-83d2-dd040bf6bd69",
-            "version": "1.0.1"
+            "version": "1.0.2"
         },
         {
             "type": "script",
             "language": "javascript",
             "entry": "index.js",
             "uuid": "55569122-98fb-4a33-90ca-b3094246c2e4",
-            "version": "1.0.1"
+            "version": "1.0.2"
         }
     ],
     "dependencies": [

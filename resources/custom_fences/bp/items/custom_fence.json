@@ -1,5 +1,5 @@
 {
-    "format_version": "1.26.60",
+    "format_version": "1.26.70",
     "minecraft:item": {
         "description": {
             "identifier": "wiki:custom_fence",
@@ -13,6 +13,9 @@
                 "block": "wiki:custom_fence",
                 "aligned_placement": true,
                 "replace_block_item": true
+            },
+            "minecraft:display_name": {
+                "value": "tile.wiki:custom_fence.name"
             },
             "minecraft:fuel": {
                 "duration": 3
